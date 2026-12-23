@@ -1,9 +1,9 @@
 // Sample data
 const queencakes = [
     { name: "Vanilla Queen cake pack of 6", price: "120 KSH", image: "img/Queencakes/queen1.jpg" },
-    { name: "Muffin", price: "20 KSH", image: "img/Queencakes/queen2.jpg" },
-    { name: "Maffin l2", price: "50S KSH", image: "img/Queencakes/queen3.jpg" },
-    { name: "Gluten-Free Mini Cheesecakes", price: "50 KSH", image: "img/Queencakes/queen4.jpg" },
+    { name: "Fruit Queen Cakes pack of 6", price: "150 KSH", image: "img/Queencakes/queen2.jpg" },
+    { name: "Blue Berry Queen Cake pack of 6", price: "180 KSH", image: "img/Queencakes/queen3.jpg" },
+    { name: "Straw Berry Queen Cake pack of 6", price: "150 KSH", image: "img/Queencakes/queen4.jpg" },
     { name: "Maffin l3", price: "50 KSH", image: "img/Queencakes/queen5.jpg" },
     { name: "Queen Cake 6", price: "50 KSH", image: "img/Queencakes/queen6.jpg" },
   
