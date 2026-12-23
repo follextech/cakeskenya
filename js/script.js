@@ -6,28 +6,7 @@ const queencakes = [
     { name: "Gluten-Free Mini Cheesecakes", price: "50 KSH", image: "img/Queencakes/queen4.jpg" },
     { name: "Maffin l3", price: "50 KSH", image: "img/Queencakes/queen5.jpg" },
     { name: "Queen Cake 6", price: "50 KSH", image: "img/Queencakes/queen6.jpg" },
-    { name: "Queen Cake 7", price: "50 KSH", image: "img/Queencakes/queen7.jpg" },
-    { name: "Queen Cake 8", price: "50 KSH", image: "img/Queencakes/queen8.jpg" },
-    { name: "Queen Cake 9", price: "50 KSH", image: "img/Queencakes/queen9.jpg" },
-    { name: "Queen Cake 10", price: "50 KSH", image: "img/Queencakes/queen10.jpg" },
-    { name: "Queen Cake 11", price: "50 KSH", image: "img/Queencakes/queen11.jpg" },
-    { name: "Queen Cake 12", price: "50 KSH", image: "img/Queencakes/queen12.jpg" },
-    { name: "Queen Cake 13", price: "50 KSH", image: "img/Queencakes/queen13.jpg" },
-    { name: "Queen Cake 14", price: "50 KSH", image: "img/Queencakes/queen14.jpg" },
-    { name: "Queen Cake 15", price: "50 KSH", image: "img/Queencakes/queen15.jpg" },
-    { name: "Queen Cake 16", price: "50 KSH", image: "img/Queencakes/queen16.jpg" },
-    { name: "Queen Cake 17", price: "50 KSH", image: "img/Queencakes/queen17.jpg" },
-    { name: "Queen Cake 18", price: "50 KSH", image: "img/Queencakes/queen18.jpg" },
-    { name: "Queen Cake 19", price: "50 KSH", image: "img/Queencakes/queen19.jpg" },
-    { name: "Queen Cake 20", price: "50 KSH", image: "img/Queencakes/queen20.jpg" },
-    { name: "Queen Cake 21", price: "50 KSH", image: "img/Queencakes/queen21.jpg" },
-    { name: "Queen Cake 22", price: "50 KSH", image: "img/Queencakes/queen22.jpg" },
-    { name: "Queen Cake 23", price: "50 KSH", image: "img/Queencakes/queen23.jpg" },
-    { name: "Queen Cake 24", price: "50 KSH", image: "img/Queencakes/queen24.jpg" },
-    { name: "Queen Cake 25", price: "50 KSH", image: "img/Queencakes/queen25.jpg" },
-    { name: "Queen Cake 26", price: "50 KSH", image: "img/Queencakes/queen26.jpg" },
-    { name: "Queen Cake 27", price: "50 KSH", image: "img/Queencakes/queen27.jpg" },
-    { name: "Queen Cake 28", price: "50 KSH", image: "img/Queencakes/queen28.jpg" }
+  
     // Add more Queen Cakes as needed
 ];
 const birthdaycakes = [
