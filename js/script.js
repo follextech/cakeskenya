@@ -1,6 +1,6 @@
 // Sample data
 const queencakes = [
-    { name: "Soft Queencake", price: "10 KSH", image: "img/Queencakes/queen1.jpg" },
+    { name: "Vanilla Queen cake pack of 6", price: "120 KSH", image: "img/Queencakes/queen1.jpg" },
     { name: "Muffin", price: "20 KSH", image: "img/Queencakes/queen2.jpg" },
     { name: "Maffin l2", price: "50S KSH", image: "img/Queencakes/queen3.jpg" },
     { name: "Gluten-Free Mini Cheesecakes", price: "50 KSH", image: "img/Queencakes/queen4.jpg" },
