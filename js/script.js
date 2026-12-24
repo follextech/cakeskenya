@@ -133,9 +133,9 @@ window.addEventListener("load", () => {
     const popup = cake.closest(".modal");
     if (!popup) return;
 
-    popup.addEventListener("shown.bs.modal", () => {
+    $(popup).one("shown.bs.modal", () => {
         cake.scrollIntoView({ block: "center" });
-    }, { once: true });
+    });
 
-    bootstrap.Modal.getOrCreateInstance(popup).show();
+    $(popup).modal("show");
 });
