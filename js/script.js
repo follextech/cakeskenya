@@ -96,15 +96,16 @@ function renderProductGrid(id,array) {
         whatsappButton.classList.add("button");
         whatsappButton.textContent = "Order on WhatsApp";
 
-       whatsappButton.addEventListener("click", () => {
-    const quantity = quantityInput.value;
-    const link = `${location.origin}${location.pathname}#${gridItem.id}`;
-    const message = `I want ${quantity} ${product.name} please and the price will add up to ${quantity * parseInt(product.price)} KSH.\n\nSee the cake: ${link}`;
-    const phoneNumber = "254712244969"; // no + sign
-    const whatsappLink = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
+              whatsappButton.addEventListener("click", () => {
+            const quantity = quantityInput.value;
+            const link = `${location.origin}${location.pathname}#${gridItem.id}`;
+            const price = parseInt(product.price);
+            const total = price ? ` and the price will add up to ${quantity * price} KSH` : ". Kindly share the price";
+            const message = `I want ${quantity} ${product.name} please${total}.\n\nSee the cake: ${link}`;
+            const phoneNumber = "254712244969";
+            const whatsappLink = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
 
-    window.location.href = whatsappLink;
-});
+            window.location.href = whatsappLink;
         });
 
         gridItem.appendChild(productImage);
@@ -116,7 +117,6 @@ function renderProductGrid(id,array) {
         productGrid.appendChild(gridItem);
     });
 }
-
 // Call the function to render the product grid
 renderProductGrid("product-grid-cake",queencakes);
 renderProductGrid("product-grid-birthday",birthdaycakes);
