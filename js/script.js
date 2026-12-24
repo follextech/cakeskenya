@@ -75,7 +75,6 @@ function renderProductGrid(id,array) {
     array.forEach((product) => {
         const gridItem = document.createElement("div");
         gridItem.classList.add("grid-item");
-        gridItem.id = product.image.replace(/[^a-z0-9]+/gi, "-");
 
         const productImage = document.createElement("img");
         productImage.src = product.image;
@@ -96,15 +95,13 @@ function renderProductGrid(id,array) {
         whatsappButton.classList.add("button");
         whatsappButton.textContent = "Order on WhatsApp";
 
-       whatsappButton.addEventListener("click", () => {
-    const quantity = quantityInput.value;
-    const link = `${location.origin}${location.pathname}#${gridItem.id}`;
-    const message = `I want ${quantity} ${product.name} please and the price will add up to ${quantity * parseInt(product.price)} KSH.\n\nSee the cake: ${link}`;
-    const phoneNumber = "254712244969"; // no + sign
-    const whatsappLink = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
+        whatsappButton.addEventListener("click", () => {
+            const quantity = quantityInput.value;
+            const message = `I want ${quantity} ${product.name} please and the price will add up to ${quantity*parseInt(product.price)}`;
+            const phoneNumber = "+254712244969"; // Replace with your WhatsApp number
+            const whatsappLink = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
 
-    window.location.href = whatsappLink;
-});
+            window.location.href = whatsappLink;
         });
 
         gridItem.appendChild(productImage);
@@ -124,10 +121,3 @@ renderProductGrid("product-grid-bread",breads);
 renderProductGrid("product-grid-cookies",cookies);
 renderProductGrid("product-grid-wedding",weddingcakes);
 renderProductGrid("product-grid-pizza",pizzas);
-window.addEventListener("load", () => {
-    const cake = document.getElementById(location.hash.slice(1));
-    if (cake) {
-        cake.style.border = "3px solid #25D366";
-        cake.scrollIntoView({ block: "center" });
-    }
-});
