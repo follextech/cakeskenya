@@ -79,6 +79,7 @@
                 <a href="about.html" class="nav-item nav-link">About</a>
                 <a href="service.html" class="nav-item nav-link">Services</a>
                 <a href="product.html" class="nav-item nav-link">Products</a>
+                <a href="#custom-cake" class="nav-item nav-link">Custom Cake</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu m-0">
@@ -679,6 +680,72 @@
         </div>
     </div>
     <!-- Testimonial End -->
+
+
+    <!-- Custom Cake Start -->
+    <div class="container-xxl py-5" id="custom-cake">
+        <div class="container" style="max-width: 720px;">
+            <div class="text-center mb-4">
+                <p class="text-primary text-uppercase mb-2">// Made For You</p>
+                <h1>Order a Custom Cake</h1>
+                <p>Order at least 2 days in advance. We confirm the price on WhatsApp.</p>
+            </div>
+            <form id="custom-cake-form" class="bg-light rounded p-4">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="cc-name">Your name</label>
+                        <input class="form-control" id="cc-name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="cc-date">Date needed</label>
+                        <input type="date" class="form-control" id="cc-date" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="cc-size">Cake size</label>
+                        <select class="form-control" id="cc-size" required><option value="">Choose...</option><option>1 kg</option><option>1.5 kg</option><option>2 kg</option><option>3 kg</option><option>Not sure, please advise</option></select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="cc-flavour">Flavour</label>
+                        <select class="form-control" id="cc-flavour" required><option value="">Choose...</option><option>Vanilla</option><option>Chocolate</option><option>Black Forest</option><option>Red Velvet</option><option>Other (describe below)</option></select>
+                    </div>
+                    <div class="col-12">
+                        <label for="cc-message">Message on the cake</label>
+                        <input class="form-control" id="cc-message" maxlength="60" placeholder="e.g. Happy Birthday Amani">
+                    </div>
+                    <div class="col-12">
+                        <label for="cc-notes">Other details (optional)</label>
+                        <textarea class="form-control" id="cc-notes" rows="3"></textarea>
+                    </div>
+                    <div class="col-12 text-center">
+                        <button type="submit" class="btn btn-primary rounded-pill py-3 px-5">Send on WhatsApp</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var form = document.getElementById("custom-cake-form");
+        var date = document.getElementById("cc-date");
+        var min = new Date();
+        min.setDate(min.getDate() + 2);
+        date.min = min.getFullYear() + "-" + String(min.getMonth() + 1).padStart(2, "0") + "-" + String(min.getDate()).padStart(2, "0");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var v = function (id) { return document.getElementById(id).value.trim(); };
+            var text = "Hello, I would like a custom cake.\n" +
+                "Name: " + v("cc-name") + "\n" +
+                "Date needed: " + v("cc-date").split("-").reverse().join("/") + "\n" +
+                "Size: " + v("cc-size") + "\n" +
+                "Flavour: " + v("cc-flavour") + "\n" +
+                "Message on cake: " + (v("cc-message") || "None") + "\n" +
+                "Other details: " + (v("cc-notes") || "None");
+            window.location.href = "https://api.whatsapp.com/send?phone=254712244969&text=" + encodeURIComponent(text);
+        });
+    })();
+    </script>
+    <!-- Custom Cake End -->
 
 
     <!-- Ordering Info Start -->
