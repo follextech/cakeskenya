@@ -107,3 +107,38 @@
         "box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:999;";
     document.body.appendChild(a);
 })();
+
+
+// Customer cake gallery: shows img/Gallery/1.jpg to 12.jpg on the homepage
+(function () {
+    var before = document.getElementById("how-to-order");
+    if (!before) return;
+
+    var section = document.createElement("div");
+    section.className = "container-xxl py-5";
+    section.id = "gallery";
+    section.style.display = "none"; // stays hidden until a photo loads
+    section.innerHTML = '<div class="container"><div class="text-center mb-5">' +
+        '<p class="text-primary text-uppercase mb-2">// Our Work</p><h1>Cakes We Have Made</h1>' +
+        '</div><div class="row g-4"></div></div>';
+    before.parentNode.insertBefore(section, before);
+    var row = section.querySelector(".row");
+
+    for (var i = 1; i <= 12; i++) {
+        (function (n) {
+            var col = document.createElement("div");
+            col.className = "col-6 col-md-4 col-lg-3";
+            col.style.order = n;
+            var img = new Image();
+            img.alt = "Cake made by Alumni Bakers";
+            img.className = "rounded w-100";
+            img.style.cssText = "aspect-ratio:1/1;object-fit:cover;";
+            img.onload = function () {
+                col.appendChild(img);
+                row.appendChild(col);
+                section.style.display = "";
+            };
+            img.src = "img/Gallery/" + n + ".jpg";
+        })(i);
+    }
+})();
