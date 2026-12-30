@@ -92,3 +92,18 @@
     
 })(jQuery);
 
+
+
+// Floating WhatsApp button (shows on every page that loads main.js)
+(function () {
+    var a = document.createElement("a");
+    a.href = "https://api.whatsapp.com/send?phone=254712244969&text=" + encodeURIComponent("Hello, I'd like to place an order.");
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.setAttribute("aria-label", "Order on WhatsApp");
+    a.innerHTML = '<i class="fab fa-whatsapp" aria-hidden="true"></i>';
+    a.style.cssText = "position:fixed;left:20px;bottom:20px;width:56px;height:56px;border-radius:50%;" +
+        "background:#25D366;color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center;" +
+        "box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:999;";
+    document.body.appendChild(a);
+})();
