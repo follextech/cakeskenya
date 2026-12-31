@@ -109,7 +109,7 @@
 })();
 
 
-// Customer cake gallery: shows img/Gallery/1.jpg to 12.jpg on the homepage
+// Customer cake gallery: shows img/Gallery/1.jpg to 30.jpg on the homepage
 (function () {
     var before = document.getElementById("how-to-order");
     if (!before) return;
@@ -124,7 +124,7 @@
     before.parentNode.insertBefore(section, before);
     var row = section.querySelector(".row");
 
-    for (var i = 1; i <= 12; i++) {
+    for (var i = 1; i <= 30; i++) {
         (function (n) {
             var col = document.createElement("div");
             col.className = "col-6 col-md-4 col-lg-3";
