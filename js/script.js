@@ -4,7 +4,7 @@ const queencakes = [
     { name: "Fruit Queen Cakes pack of 6", price: "150 KSH", image: "img/Queencakes/queen2.jpg" },
     { name: "Blue Berry Queen Cake pack of 6", price: "180 KSH", image: "img/Queencakes/queen3.jpg" },
     { name: "Straw Berry Queen Cake pack of 6", price: "150 KSH", image: "img/Queencakes/queen4.jpg" },
-    { name: "Maffin l3", price: "50 KSH", image: "img/Queencakes/queen5.jpg" },
+    { name: "Muffin l3", price: "50 KSH", image: "img/Queencakes/queen5.jpg" },
     { name: "Queen Cake 6", price: "50 KSH", image: "img/Queencakes/queen6.jpg" },
   
     // Add more Queen Cakes as needed
@@ -15,12 +15,12 @@ const birthdaycakes = [
     { name: "Black Forest1", price: "1800 KSH", image: "img/Birthday/cake3.jpg" },
     { name: "Black Forest2", price: "1800 KSH", image: "img/Birthday/cake4.jpg" },
     { name: "Vanilla Cake", price: "1700 KSH", image: "img/Birthday/cake5.jpg" },
-    { name: "Choclate Cake1", price: "1800 KSH", image: "img/Birthday/cake6.jpg" },
-    { name: "Choclate Cake2", price: "1700 KSH", image: "img/Birthday/cake7.jpg" },
+    { name: "Chocolate Cake1", price: "1800 KSH", image: "img/Birthday/cake6.jpg" },
+    { name: "Chocolate Cake2", price: "1700 KSH", image: "img/Birthday/cake7.jpg" },
     { name: "Black Forest3", price: "1700 KSH", image: "img/Birthday/cake8.jpg" },
-    { name: "Red Velvate Cake1", price: "1900 KSH", image: "img/Birthday/cake9.jpg" },
-    { name: "Red Velvate2", price: "2500 KSH", image: "img/Birthday/cake10.jpg" },
-    { name: "Red Velvate3", price: "1750 KSH", image: "img/Birthday/cake11.jpg" }
+    { name: "Red Velvet Cake1", price: "1900 KSH", image: "img/Birthday/cake9.jpg" },
+    { name: "Red Velvet2", price: "2500 KSH", image: "img/Birthday/cake10.jpg" },
+    { name: "Red Velvet3", price: "1750 KSH", image: "img/Birthday/cake11.jpg" }
     // Add more birthday cakes as needed
 ];
 
